@@ -16,7 +16,15 @@
     PlayerAction ['SendDialogue'] (Text('Goodbye %default%'), Number(1)) <%all_player%>;
   ```
 
-### Indentation
+#### Method Class Syntax
+
+   * Method's are the main function and define what is going on, but each method is split into classes.
+   ```javascript
+      PlayerEvent ['Join']```
+
+   * Method's and the method class are separated by a space. All method classes are strings.
+
+#### Indentation
 When starting with an *event*, *loop* or *function* you must indent all of the code included in the event/loop/function.
 ```javascript
 PlayerEvent ['Sneak']
