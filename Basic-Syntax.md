@@ -1,9 +1,9 @@
 ### Syntax Symbols
 
+  * method class - []
   * parameters - ()
   * grouping - {}
   * strings - ''
-  * method class - []
   * target - <>
   * end statement - ;
   * variable targets %%
