@@ -12,5 +12,7 @@
 
 ## 4 Variables
 
-## 5 Examples
+## 5 File System and Errors
+
+## 6 Examples
  
