@@ -20,7 +20,8 @@
 
    * Method's are the main function and define what is going on, but each method is split into classes.
    ```javascript
-      PlayerEvent ['Join']```
+      PlayerEvent ['Join']
+  ```
 
    * Method's and the method class are separated by a space. All method classes are strings.
 
