@@ -25,6 +25,15 @@
 
    * Method's and the method class are separated by a space. All method classes are strings.
 
+### Parameters
+
+   * Parameters define the input variables of the method class.
+   ```javascript
+      PlayerAction [SendMessage] (Text('Example'))``` 
+   * Separate parameters using the , symbol
+   ```javascript
+      PlayerAction [SendDialogue] (Text('Example1'), Text('Example2'))``` 
+
 #### Indentation
 When starting with an *event*, *loop* or *function* you must indent all of the code included in the event/loop/function.
 ```javascript
