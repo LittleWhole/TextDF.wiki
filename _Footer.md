@@ -1,0 +1,1 @@
+> _TextDF is a system of expressing DiamondFire code textually, without having to show the blocks. This project was started by LittleWhole and RedsBro. Anyone is free to contribute. This wiki is for reference and to learn how the TextDF language works._
