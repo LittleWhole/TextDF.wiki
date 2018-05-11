@@ -2,11 +2,9 @@
 
   * method class - []
   * parameters - ()
-  * grouping - {}
   * strings - ''
-  * target - <>
   * end statement - ;
-  * variable targets %%
+  * separate parameter - ,
 
   ```javascript
   PlayerEvent ['Join']
@@ -25,7 +23,7 @@
 
    * Method's and the method class are separated by a space. All method classes are strings.
 
-### Parameters
+#### Parameters
 
    * Parameters define the input variables of the method class.
    ```javascript
@@ -35,7 +33,8 @@
       PlayerAction [SendDialogue] (Text('Example1'), Text('Example2'))``` 
 
 #### Indentation
-When starting with an *event*, *loop* or *function* you must indent all of the code included in the event/loop/function.
+   * When starting with an *event*, *loop* or *function* you must indent all of the code included in the event/loop/function.
+   * Additionally you must indent *if* and *else* methods as well as grouping them.  
 ```javascript
 PlayerEvent ['Sneak']
   /* Indented code will denote it is part of the PlayerEvent */
