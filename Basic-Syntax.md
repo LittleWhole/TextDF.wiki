@@ -27,7 +27,8 @@
 
    * Parameters define the input variables of the method class.
    ```javascript
-      PlayerAction [SendMessage] (Text('Example'))``` 
+      PlayerAction [SendMessage] (Text('Example'))
+   ```
    * Separate parameters using the , symbol
    ```javascript
       PlayerAction [SendDialogue] (Text('Example1'), Text('Example2'))
