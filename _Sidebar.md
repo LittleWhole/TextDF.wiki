@@ -11,6 +11,9 @@
 ## 3 Targets
 
 ## 4 Variables
+### 4.1 Regular
+4.1.1 [Sound Effects](https://github.com/LittleWhole/TextDF/wiki/Sound%20Effects)
+### 4.2 Dynamic
 
 ## 5 File System and Errors
 
