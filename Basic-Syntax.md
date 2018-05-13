@@ -14,14 +14,14 @@
     PlayerAction ['SendDialogue'] (Text('Goodbye %default%'), Number(1)) <%all_player%>;
   ```
 
-#### Method Class Syntax
+#### Sign Method Syntax
 
-   * Method's are the main function and define what is going on, but each method is split into classes.
+   * Classes are the main function and define what is going on, but each class is split into sign methods.
    ```javascript
       PlayerEvent ['Join']
   ```
 
-   * Method's and the method class are separated by a space. All method classes are strings.
+   * Classes and the sign method are separated by a space. All sign methods are strings.
 
 #### Parameters
 
