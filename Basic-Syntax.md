@@ -1,8 +1,8 @@
 ### Syntax Symbols
 
-  * method class - []
+  * sign method - []
   * parameters - ()
-  * strings - ''
+  * strings (text) - ''
   * end statement - ;
   * separate parameter - ,
 
