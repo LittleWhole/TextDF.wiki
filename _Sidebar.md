@@ -9,6 +9,7 @@
 ## 2 Methods
 ### 2.1 Events
 2.1.1 [Player Events](https://github.com/LittleWhole/TextDF/wiki/2.1.1-Player-Event)
+2.1.2 [Entity Events](https://github.com/LittleWhole/TextDF/wiki/Entity-Events)
 ### 2.2 Actions
 
 ### 2.3 Loops and Repeat
