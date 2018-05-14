@@ -18,7 +18,7 @@
 * 2.3.1 [Loop](https://github.com/LittleWhole/TextDF/wiki/Loop)
 * 2.3.2 [Repeat](https://github.com/LittleWhole/TextDF/wiki/Repeat)
 ### 2.4 Ifs and Else
-
+* 2.4.1 [If Player](https://github.com/LittleWhole/TextDF/wiki/If-Player)
 ### 2.5 Functions
 
 ### 2.6 Control and Select Object
