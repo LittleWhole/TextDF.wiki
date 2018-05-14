@@ -11,7 +11,7 @@
 * 2.1.1 [Player Events](https://github.com/LittleWhole/TextDF/wiki/2.1.1-Player-Event)
 * 2.1.2 [Entity Events](https://github.com/LittleWhole/TextDF/wiki/Entity-Events)
 ### 2.2 Actions
-
+* 2.2.1 [Player Actions](https://github.com/LittleWhole/TextDF/wiki/Player-Actions)
 ### 2.3 Loops and Repeat
 
 ### 2.4 Ifs and Else
