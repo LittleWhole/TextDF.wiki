@@ -15,7 +15,7 @@
 * 2.2.2 [Entity Actions](https://github.com/LittleWhole/TextDF/wiki/Entity-Actions)
 * 2.2.3 [Game Actions](https://github.com/LittleWhole/TextDF/wiki/Game-Actions)
 ### 2.3 Loops and Repeat
-
+* 2.3.1 [Loop](https://github.com/LittleWhole/TextDF/wiki/Loop)
 ### 2.4 Ifs and Else
 
 ### 2.5 Functions
