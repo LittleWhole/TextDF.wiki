@@ -7,6 +7,17 @@
 
 
 ## 2 Methods
+### 2.1 Events
+
+### 2.2 Actions
+
+### 2.3 Loops and Repeat
+
+### 2.4 Ifs and Else
+
+### 2.5 Functions
+
+### 2.6 Control and Select Object
 
 ## 3 Targets
 
