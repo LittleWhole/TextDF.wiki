@@ -8,7 +8,7 @@
 
 ## 2 Methods
 ### 2.1 Events
-
+2.1.1 [Player event](https://github.com/LittleWhole/TextDF/wiki/2.1.1-Player-Event)
 ### 2.2 Actions
 
 ### 2.3 Loops and Repeat
