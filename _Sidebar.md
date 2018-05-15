@@ -20,6 +20,7 @@
 ### 2.4 Ifs and Else
 * 2.4.1 [If Player](https://github.com/LittleWhole/TextDF/wiki/If-Player)
 * 2.4.2 [If Entity](https://github.com/LittleWhole/TextDF/wiki/If-Entity)
+* 2.4.3 [If Game](https://github.com/LittleWhole/TextDF/wiki/If-Game)
 ### 2.5 Functions
 
 ### 2.6 Control and Select Object
