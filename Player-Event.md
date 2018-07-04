@@ -35,3 +35,8 @@
  * StopSprint - When a player stops sprinting.
  * Walk - When a player walks.
  * FallDamage - When a player takes fall damage.
+
+```javascript
+PlayerAction ['Join']
+ PlayerAction ['SendMessage'] ('Test') <%all%>;
+```
