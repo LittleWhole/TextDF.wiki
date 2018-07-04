@@ -1,1 +1,11 @@
-Filler Text
+### Grouping Syntax
+ When using an if or an else statement all code inside must be grouped and indented.
+ * Grouping symbols: {}
+
+```javascript
+PlayerEvent ['Join']
+ IfPlayer ['NameEquals'] (Text('ArtificialLegacy')) <%default%> {
+  PlayerAction ['SendMessage'] (Text('A developer has joined!')) <%all%>;
+ } Else {
+  PlayerAction ['SendMessage'] (Text('Some random person joined.')) <%all%>;
+ }
