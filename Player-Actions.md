@@ -48,6 +48,20 @@
  * AutoRespawn - Respawns a dead player.
  * Kick - Kicks the player from the plot.
  * RewardDFC - Rewards the player with DFC.
+ * Damage - Damages the player. (Number(Health))
+ * Heal - Heals the player. (Number(Health))
+ * GiveEffect - Gives the player the specified potion effects. (Potion(s))
+ * RemoveAllEffects - Removes all potion effects from the player.
+ * RemoveEffect - Removes specified potion effects from the player. (Potions(s))
+ * SetXPLevel - Sets the player's experience level. (Number(Level))
+ * SetXPProg - Sets the player's experience progress bar to a percent. (Number(Percent (0 - 100)))
+ * SetFood - Sets the player's food level. (Number(Hunger Level (1 - 20)))
+ * SetSaturation - Sets the player's saturation level. (Number(Saturation Level (1-20)))
+ * SetMaxHealth - Sets the maximum health for the player. (Number(Health))
+ * SetAttackSpeed - Sets the selected player's attack speed. (Number(Speed))
+ * SetFire - Sets the player on fire. (Number(Duration))
+ * SetFlightSpeed - Sets the player's flight speed. (Number(Percent (0 - 1000)))
+ * SetWalkSpeed - Sets the player's walking speed. (Number(Percent (0 - 500)))
 
 ```javascript
 PlayerAction ['Join']
