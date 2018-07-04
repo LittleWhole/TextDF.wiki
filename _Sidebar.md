@@ -26,6 +26,7 @@
 * 2.4.5 [Else](https://github.com/LittleWhole/TextDF/wiki/Else)
 ### 2.5 Functions
 * 2.5.1 [Function](https://github.com/LittleWhole/TextDF/wiki/Function)
+* 2.5.2 [Call Function](https://github.com/LittleWhole/TextDF/wiki/Call-Function)
 ### 2.6 Control and Select Object
 
 ## 3 Targets
