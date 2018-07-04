@@ -2,6 +2,7 @@
 ## 1 Introduction
 ### 1.1 Info pages
 * 1.1.1 [Home Page](https://github.com/LittleWhole/TextDF/wiki)
+* 1.1.2 [Credits] (https://github.com/LittleWhole/TextDF/wiki/Credits)
 ### 1.2 Basics
 * 1.2.1 [Basic Syntax](https://github.com/LittleWhole/TextDF/wiki/Basic%20Syntax)
 
