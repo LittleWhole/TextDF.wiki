@@ -1,6 +1,6 @@
 ### Class
  Entity events are called every time an entity performs a certain action.
- * Define a player event using: EntityEvent []
+ * Define an entity event using: EntityEvent []
 
 ### Sign Methods
  * MobDamageMob - When a mob damages a mob.
