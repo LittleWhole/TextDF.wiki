@@ -38,5 +38,5 @@
 
 ```javascript
 PlayerAction ['Join']
- PlayerAction ['SendMessage'] ('Test') <%all%>;
+ PlayerAction ['SendMessage'] ('%default% joined.') <%all%>;
 ```
