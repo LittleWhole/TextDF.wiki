@@ -7,7 +7,9 @@ Define a repeat using: Repeat []
 * Forever - Loops forever.
 * RepeatWhile - Repeats while a condition is true. (Text(If sign method), params(If sign method parameters))
 
+```javascript
 PlayerEvent ['Join']
  Repeat ['NTimes'] (5) {
   PlayerAction ['SendMessage'] (Text('Hello')) <%default%>;
  }
+```
