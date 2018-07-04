@@ -24,6 +24,7 @@
 * 2.4.3 [If Game](https://github.com/LittleWhole/TextDF/wiki/If-Game)
 * 2.4.4 [If Variable](https://github.com/LittleWhole/TextDF/wiki/If-Variable)
 * 2.4.5 [Else](https://github.com/LittleWhole/TextDF/wiki/Else)
+* 2.4.6 [Grouping](https://github.com/LittleWhole/TextDF/wiki/Grouping)
 ### 2.5 Functions
 * 2.5.1 [Function](https://github.com/LittleWhole/TextDF/wiki/Function)
 * 2.5.2 [Call Function](https://github.com/LittleWhole/TextDF/wiki/Call-Function)
