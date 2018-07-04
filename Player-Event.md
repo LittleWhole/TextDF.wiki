@@ -1,5 +1,5 @@
 ### Class
- Player events are called every time a player does a certain action.
+ Player events are called every time a player performs a certain action.
  * Define a player event using: PlayerEvent []
 
 ### Sign Methods
