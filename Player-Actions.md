@@ -62,6 +62,27 @@
  * SetFire - Sets the player on fire. (Number(Duration))
  * SetFlightSpeed - Sets the player's flight speed. (Number(Percent (0 - 1000)))
  * SetWalkSpeed - Sets the player's walking speed. (Number(Percent (0 - 500)))
+ * EnablePVP - Allows the player to engage in combat.
+ * DisablePVP - Prevents the player from engaging in combat.
+ * SetTime - Sets the time of day for the player. (Number(Time (0 - 24,000)))
+ * EnableFlight - Allows the player to fly.
+ * DisableFlight - Prevents the player from flying.
+ * AllowItemDrops - Allows the player to drop items.
+ * DisableItemDrops - Prevents the player from dropping items.
+ * KeepItems - The player will keep their inventory on death.
+ * LoseItems - The player will loose their inventory on death.
+ * SetWeatherClear - Sets the weather for the player to clear.
+ * SetWeatherDownfall - Sets the weather for the player to downfall.
+ * EnableProjCollisions - Allows projectiles to hit the player.
+ * DisableProjCollisions - Prevents projectiles from hitting the player.
+ * EnableNaturalRegen - Allows the player to regenerate health naturally.
+ * DisableNaturalRegen - Prevents the player from regenerating health naturally.
+ * AllowBlockInteractions - Allows the player to interact with blocks. (Items(Blocks to enable.))
+ * DisableBlockInteractions - Prevents the player from interacting with blocks.
+ * EnableDeathDrops - The player's inventory will drop on the ground on death.
+ * DisableDeathDrops - The player's inventory won't drop on the ground on death.
+ * SetAdventureMode - Sets the player's gamemode to adventure.
+ * SetSurvivalMode - Sets the selected player's gamemode to survival.
 
 ```javascript
 PlayerAction ['Join']
