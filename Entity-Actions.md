@@ -24,7 +24,7 @@
  * Undisguise - Undisguises the entity.
  * EnableDeathDrops - Enables death loot drops for the entity.
  * DisableDeathDrops - Disables death loot drops for the entity.
- * SetMaxHealth - Sets the maximum health for the entity.
+ * SetMaxHealth - Sets the maximum health for the entity. (Number(Health))
  * EnableProjCollisions - Allows projectiles to hit the mob.
  * DisableProjCollisions - Prevents projectiles from hitting the mob. 
  * EnableAI - Enables the mob's AI.
