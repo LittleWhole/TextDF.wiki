@@ -1,5 +1,5 @@
 ### Grouping Syntax
- When using an if or an else statement all code inside must be grouped and indented.
+ When using an *if*, *else* or a *repeat* statement all code inside must be grouped and indented.
  * Grouping symbols: {}
 
 ```javascript
