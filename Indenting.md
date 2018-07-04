@@ -7,3 +7,4 @@ PlayerEvent ['Sneak']
   PlayerAction ['LaunchUp'] (Number(20)) <%default_player%>;
 PlayerAction ['LaunchForward'] (Number(20)) <%default_player%>; /* this is not part of the PlayerEvent, and does not function; is not part of any event, loop, or function */
 ```
+* Code that isn't indented properly will throw an error and will stop the code reader.
