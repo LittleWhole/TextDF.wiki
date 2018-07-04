@@ -5,7 +5,7 @@
 * 1.1.2 [Credits](https://github.com/LittleWhole/TextDF/wiki/Credits)
 ### 1.2 Basics
 * 1.2.1 [Basic Syntax](https://github.com/LittleWhole/TextDF/wiki/Basic%20Syntax)
-
+* 1.2.2 [Indenting](https://github.com/LittleWhole/TextDF/wiki/Indenting)
 
 ## 2 Methods
 ### 2.1 Events
