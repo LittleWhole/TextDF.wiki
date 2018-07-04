@@ -6,5 +6,5 @@
 
 ```javascript
 Loop ['10']
- PlayerAction ['SendMessage] ('Test') <%all%>;
+ PlayerAction ['SendMessage'] ('Test') <%all%>;
 ```
