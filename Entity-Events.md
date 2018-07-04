@@ -9,3 +9,8 @@
  * ProjKillMob - When a projectile kills a mob.
  * MobTakeDamage - When a mob takes damage.
  * MobDeath  - When a mob dies.
+
+```javascript
+EntityEvent ['MobDamageMob']
+ PlayerAction ['SendMessage'] ('%damager_entity% damaged %victim_entity%') <%all_player%>;
+```
