@@ -9,3 +9,4 @@ PlayerEvent ['Join']
  } Else {
   PlayerAction ['SendMessage'] (Text('Someone joined...')) <%all%>;
  }
+```
