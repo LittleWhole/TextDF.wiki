@@ -12,3 +12,8 @@
  * Range - Checks if a value is between 2 other values. (Var, Var(Range start), Var(Range end))
  * TextEquals - Checks if a text value is equal to another text item, upper and lower case is ignored. (Text, Text)
  * TextContains - Checks if a text value contains another text item. (Text, Text)
+
+```javascript
+PlayerEvent ['Join']
+ IfVar ['Equals'] (Var('%default% joins'), Number(0)) <%default%> {
+  PlayerAction ['SendMessage'] (Text('%default% joined for the first time!')) <%all%>
