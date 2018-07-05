@@ -41,6 +41,7 @@
 * 4.1.2 [Game Values](https://github.com/LittleWhole/TextDF/wiki/Game-Values)
 * 4.1.3 [Potion Effects](https://github.com/LittleWhole/TextDF/wiki/Potion-Effects)
 * 4.1.4 [Particle Effects](https://github.com/LittleWhole/TextDF/wiki/Particle-Effects)
+* 4.1.5 [Items](https://github.com/LittleWhole/TextDF/wiki/Items)
 ### 4.2 Dynamic
 
 ## 5 File System and Errors
