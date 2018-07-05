@@ -30,7 +30,7 @@
 * 2.5.2 [Call Function](https://github.com/LittleWhole/TextDF/wiki/Call-Function)
 ### 2.6 Control and Select Object
 * 2.6.1 [Control](https://github.com/LittleWhole/TextDF/wiki/Control)
-* 2.6.2 [Select Object](https://github.com/LittleWhole/TextDF/wiki/Select-Objects)
+* 2.6.2 [Select Object](https://github.com/LittleWhole/TextDF/wiki/Select-Object)
 ### 2.7 Var
 
 ## 3 Targets
