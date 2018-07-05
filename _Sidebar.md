@@ -7,6 +7,7 @@
 * 1.2.1 [Basic Syntax](https://github.com/LittleWhole/TextDF/wiki/Basic%20Syntax)
 * 1.2.2 [Indenting](https://github.com/LittleWhole/TextDF/wiki/Indenting)
 * 2.2.3 [Grouping](https://github.com/LittleWhole/TextDF/wiki/Grouping)
+* 2.2.4 [Not](https://github.com/LittleWhole/TextDF/wiki/Not)
 
 ## 2 Methods
 ### 2.1 Events
