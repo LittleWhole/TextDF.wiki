@@ -1,6 +1,6 @@
 ### TextDF Developers
  * LittleWhole
- * ArtificialLegacy (RedsBro)
+ * ArtificialLegacy
 
 ### DiamondFire
  DiamondFire is a Minecraft 1.12.2 server based around creating your own unique minigames using a custom coding language! This language is based on that server, meant to be able to debug code and visualize it.
