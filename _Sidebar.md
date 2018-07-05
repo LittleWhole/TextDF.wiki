@@ -12,10 +12,11 @@
 ### 2.1 Events
 * 2.1.1 [Player Events](https://github.com/LittleWhole/TextDF/wiki/Player-Event)
 * 2.1.2 [Entity Events](https://github.com/LittleWhole/TextDF/wiki/Entity-Events)
-### 2.2 Actions
+### 2.2 Actions and Set Variable
 * 2.2.1 [Player Actions](https://github.com/LittleWhole/TextDF/wiki/Player-Actions)
 * 2.2.2 [Entity Actions](https://github.com/LittleWhole/TextDF/wiki/Entity-Actions)
 * 2.2.3 [Game Actions](https://github.com/LittleWhole/TextDF/wiki/Game-Actions)
+* 2.2.4 [Set Variable](https://github.com/LittleWhole/TextDF/wiki/Set-Variable)
 ### 2.3 Loops and Repeat
 * 2.3.1 [Loop](https://github.com/LittleWhole/TextDF/wiki/Loop)
 * 2.3.2 [Repeat](https://github.com/LittleWhole/TextDF/wiki/Repeat)
@@ -31,8 +32,6 @@
 ### 2.6 Control and Select Object
 * 2.6.1 [Control](https://github.com/LittleWhole/TextDF/wiki/Control)
 * 2.6.2 [Select Object](https://github.com/LittleWhole/TextDF/wiki/Select-Object)
-### 2.7 Var
-* 2.7.1 [Set Variable](https://github.com/LittleWhole/TextDF/wiki/Set-Variable)
 ## 3 Targets
 
 ## 4 Variables
