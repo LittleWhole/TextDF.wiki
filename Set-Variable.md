@@ -1,0 +1,32 @@
+### Class
+Variables are a major part of Text DF, they are used to save and compare values.
+* Define a set variable using: Var []
+
+### Sign Methods
+ * Set - Sets a dynamic variable to a value. (Var, Number(s))
+ * Sum - Sets a dynamic variable to the sum of multiple values. (Var, Number(s))
+ * Difference - Sets a dynamic variable to the difference between multiple numbers. (Var, Number(s))
+ * Product - Sets a dynamic variable to the product of multiple numbers. (Var, Number(s))
+ * Quotient - Sets a dynamic variable to the quotient of multiple numbers. (Var, Number, Number(s))
+ * Remainder - Sets a dynamic variable to the remainder of multiple numbers. (Var, (Numbers))
+ * Increment - Increments the dynamic variable by a number. (Var, Number)
+ * Decrement - Decrements the dynamic variable by a number. (Var, Number)
+ * ParseNumber - Parses a text value into a number if possible. (Var, Text)
+ * RandomNumber - Sets a dynamic variable to a number between two other numbers.(Var, Number, Number)
+ * CombineText - Sets a dynamic variable to the combined value of multiple text values. (Var, Text(s))
+ * RemoveText - Removes all instances of a certain text value from a text variable. (Var, Text, Text)
+ * TrimText - Trims a text variable. (Var, Number, Number)
+ * TextLength - Sets a dynamic variable to the length of a text variable. (Var, Text)
+ * RandomObject - Sets a dynamic variable to a random value. (Var, Variables)
+ * SetX - Sets the x coordinate of a location variable. (Location, Number)
+ * SetY - Sets the y coordinate of a location variable. (Location, Number)
+ * SetZ - Sets the z coordinate of a location variable. (Location, Number)
+ * SetPitch - Sets the pitch of a location variable. (Location, Number)
+ * SetYaw - Sets the yaw of a location variable. (Location, Number)
+ * SetCoords - Sets all coordinate values of a location variable. (Location, Number, Number, Number, Number, Number)
+ * ParseX - Parses the x coordinate of a location. (Var, Location)
+ * ParseY - Parses the y coordinate of a location. (Var, Location)
+ * ParseZ - Parses the z coordinate of a location. (Var, Location)
+ * ParsePitch - Parses the pitch of a location. (Var, Location)
+ * ParseYaw - Parses the yaw of a location. (Var, Location)
+ * Distance - Sets a dynamic variable to the distance between 2 locations. (Var, Location, Location)
