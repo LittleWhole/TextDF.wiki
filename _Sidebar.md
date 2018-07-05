@@ -42,6 +42,6 @@
 ### 4.2 Dynamic
 
 ## 5 File System and Errors
-
+* 5.1.1 [Files](https://github.com/LittleWhole/TextDF/wiki/Files)
 ## 6 Examples
  
