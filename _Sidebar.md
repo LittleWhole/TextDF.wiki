@@ -44,6 +44,7 @@
 * 4.1.5 [Items](https://github.com/LittleWhole/TextDF/wiki/Items)
 ### 4.2 Dynamic
 * 4.2.1 [Number](https://github.com/LittleWhole/TextDF/wiki/Number)
+* 4.2.2 [Text](https://github.com/LittleWhole/TextDF/wiki/Text)
 ## 5 File System and Errors
 ### 5.1 Files
 * 5.1.1 [Files](https://github.com/LittleWhole/TextDF/wiki/Files)
