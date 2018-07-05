@@ -1,0 +1,31 @@
+# What are potion effects?
+Potion effects are used to give players or mobs status effects.
+
+### Potion Effect Class List
+ * SPEED
+ * SLOW
+ * FAST_DIGGING
+ * SLOW_DIGGING
+ * INCREASE_DAMAGE
+ * HEAL
+ * HARM
+ * JUMP
+ * CONFUSION
+ * REGENERATION
+ * DAMAGE_RESISTANCE
+ * FIRE_RESISTANCE
+ * WATER_BREATHING
+ * INVISIBILITY
+ * BLINDNESS
+ * NIGHT_VISION
+ * HUNGER
+ * WEAKNESS
+ * POISON
+ * WITHER
+ * HEALTH_BOOST
+ * ABSORPTION
+ * SATURATION
+ * GLOWING
+ * LEVITATION
+ * LUCK
+ * UNLUCK
