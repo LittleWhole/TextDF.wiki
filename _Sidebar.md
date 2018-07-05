@@ -20,18 +20,17 @@
 ### 2.3 Loops and Repeat
 * 2.3.1 [Loop](https://github.com/LittleWhole/TextDF/wiki/Loop)
 * 2.3.2 [Repeat](https://github.com/LittleWhole/TextDF/wiki/Repeat)
-### 2.4 Ifs and Else
+* 2.3.3 [Control](https://github.com/LittleWhole/TextDF/wiki/Control)
+### 2.4 Ifs Else and Select Object
 * 2.4.1 [If Player](https://github.com/LittleWhole/TextDF/wiki/If-Player)
 * 2.4.2 [If Entity](https://github.com/LittleWhole/TextDF/wiki/If-Entity)
 * 2.4.3 [If Game](https://github.com/LittleWhole/TextDF/wiki/If-Game)
 * 2.4.4 [If Variable](https://github.com/LittleWhole/TextDF/wiki/If-Variable)
 * 2.4.5 [Else](https://github.com/LittleWhole/TextDF/wiki/Else)
+* 2.4.6 [Select Object](https://github.com/LittleWhole/TextDF/wiki/Select-Object)
 ### 2.5 Functions
 * 2.5.1 [Function](https://github.com/LittleWhole/TextDF/wiki/Function)
 * 2.5.2 [Call Function](https://github.com/LittleWhole/TextDF/wiki/Call-Function)
-### 2.6 Control and Select Object
-* 2.6.1 [Control](https://github.com/LittleWhole/TextDF/wiki/Control)
-* 2.6.2 [Select Object](https://github.com/LittleWhole/TextDF/wiki/Select-Object)
 ## 3 Targets
 
 ## 4 Variables
