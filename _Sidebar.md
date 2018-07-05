@@ -32,7 +32,7 @@
 * 2.6.1 [Control](https://github.com/LittleWhole/TextDF/wiki/Control)
 * 2.6.2 [Select Object](https://github.com/LittleWhole/TextDF/wiki/Select-Object)
 ### 2.7 Var
-
+* 2.7.1 [Set Variable](https://github.com/LittleWhole/TextDF/wiki/Set-Variable)
 ## 3 Targets
 
 ## 4 Variables
