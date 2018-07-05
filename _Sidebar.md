@@ -36,6 +36,7 @@
 ## 4 Variables
 ### 4.1 Static
 * 4.1.1 [Sound Effects](https://github.com/LittleWhole/TextDF/wiki/Sound%20Effects)
+* 4.1.2 [Game Values](https://github.com/LittleWhole/TextDF/wiki/Game-Values)
 ### 4.2 Dynamic
 
 ## 5 File System and Errors
