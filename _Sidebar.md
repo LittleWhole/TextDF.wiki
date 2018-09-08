@@ -51,5 +51,6 @@
 * 5.1.1 [Files](https://github.com/LittleWhole/TextDF/wiki/Files)
 ### 5.2 Errors
 * 5.2.1 [Loop Errors](https://github.com/LittleWhole/TextDF/wiki/Loop-Errors)
+* 5.2.2 [Syntax Errors](https://github.com/LittleWhole/TextDF/wiki/Syntax-Errors)
 ## 6 Examples
  
