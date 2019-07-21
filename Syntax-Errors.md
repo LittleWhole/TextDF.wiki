@@ -1,1 +1,1 @@
-filler
+"You cannot have more than one event in a line!" - also known as MultipleEventException - is thrown if an event is indented inside a master event.
